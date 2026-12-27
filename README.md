@@ -1,4 +1,4 @@
-<h1><img src="./assets/wave.svg" width="32" alt="Hi" /> Hey! Nice to see you.</h1>
+<h1><img src="https://raw.githubusercontent.com/AuroraKON6/AuroraKON6/main/assets/wave.svg" width="32" alt="Hi" /> Hey! Nice to see you.</h1>
 
 <p>Welcome to my page! 你好，欢迎来到我的主页。<br/>
 I'm <b>AuroraKON6</b>, an <b>AI &amp; Full-Stack Developer</b> based in <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> <b>Guangzhou, China（广州）</b>.<br/>
@@ -32,7 +32,7 @@ Building practical LLM Agents, multimodal tools, and full-stack web apps. 专注
       <td><b>⭐ Stars</b></td>
       <td><b>📚 Forks</b></td>
       <td><b>🛎 Issues</b></td>
-      <td><b>📬 Pull Requests</b></td>
+      <td><b>📬 PRs</b></td>
     </tr>
   </thead>
   <tbody>
@@ -105,8 +105,8 @@ Building practical LLM Agents, multimodal tools, and full-stack web apps. 专注
 </ul>
 
 <h3>Hello from <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> Guangzhou! 广州此刻</h3>
-<p>Currently, the weather is: <b>6.6°C</b> (feels like <b>3.0°C</b>), <i>晴朗夜晚 / Clear night</i> 🌙<br/>
-Humidity 湿度: <b>53%</b> · Wind 风速: <b>7.4 km/h</b><br/>
+<p>Currently, the weather is: <b>6.4°C</b> (feels like <b>2.9°C</b>), <i>晴朗夜晚 / Clear night</i> 🌙<br/>
+Humidity 湿度: <b>53%</b> · Wind 风速: <b>7.2 km/h</b><br/>
 Today, the sun rises at <b>07:06</b> and sets at <b>17:49</b> (CST / UTC+8).</p>
 
 <h3>Where to find me · 联系我</h3>
@@ -117,7 +117,7 @@ Today, the sun rises at <b>07:06</b> and sets at <b>17:49</b> (CST / UTC+8).</p>
 
 ---
 
-<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>! 本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新。<br/>Last refresh / 最后更新：<b>2026-12-27 23:58 CST</b></p>
+<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>!<br/>本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新 · Last refresh：<b>2026-12-28 00:00 CST</b></p>
 <p align="center">
   <img alt="README build" src="https://github.com/AuroraKON6/AuroraKON6/actions/workflows/update-readme.yml/badge.svg" />
   <img alt="Stars" src="https://img.shields.io/github/stars/AuroraKON6/AuroraKON6?style=flat-square&labelColor=343b41" />

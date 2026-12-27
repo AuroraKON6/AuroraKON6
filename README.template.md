@@ -1,4 +1,4 @@
-<h1><img src="https://raw.githubusercontent.com/AuroraKON6/AuroraKON6/main/assets/wave.svg" width="32" alt="Hi" /> Hey! Nice to see you.</h1>
+<h1><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f60e/512.gif" width="32" alt="😎" /> Hey! Nice to see you.</h1>
 
 <p>Welcome to my page! 你好，欢迎来到我的主页。<br/>
 I'm <b>AuroraKON6</b>, an <b>AI &amp; Full-Stack Developer</b> based in <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> <b>Guangzhou, China（广州）</b>.<br/>
@@ -29,10 +29,10 @@ Building practical LLM Agents, multimodal tools, and full-stack web apps. 专注
   <thead align="center">
     <tr>
       <td><b>🎁 Projects / 项目</b></td>
-      <td><b>⭐ Stars</b></td>
-      <td><b>📚 Forks</b></td>
-      <td><b>🛎 Issues</b></td>
-      <td><b>📬 PRs</b></td>
+      <td><b>⭐&nbsp;Stars</b></td>
+      <td><b>📚&nbsp;Forks</b></td>
+      <td><b>🛎&nbsp;Issues</b></td>
+      <td><b>📬&nbsp;PRs</b></td>
     </tr>
   </thead>
   <tbody>

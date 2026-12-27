@@ -1,8 +1,9 @@
 <h1><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f60e/512.gif" width="32" alt="😎" /> Hey! Nice to see you.</h1>
 
 <p>Welcome to my page! 你好，欢迎来到我的主页。<br/>
-I'm <b>AuroraKON6</b>, an <b>AI &amp; Full-Stack Developer</b> based in <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> <b>Guangzhou, China（广州）</b>.<br/>
-Building practical LLM Agents, multimodal tools, and full-stack web apps. 专注于 AI Agent、多模态应用与实用全栈工具开发。</p>
+I'm <b>AuroraKON6</b> — <b>University Student · AI Creator · Agent Researcher</b><br/>
+在校大学生 · AI 创作者 · Agent 研究者 · Based in <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> <b>Guangzhou, China（广州）</b><br/>
+Exploring practical LLM Agents, multimodal creation, and full-stack apps. 专注于 AI Agent、多模态创作与实用全栈工具。</p>
 
 <h3>Things I code with · 技术栈</h3>
 <p>

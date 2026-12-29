@@ -98,17 +98,17 @@ Exploring practical LLM Agents, multimodal creation, and full-stack apps. 专注
 
 <h3>Recent public updates · 近期公开动态</h3>
 <ul>
-  <li><a href="https://github.com/AuroraKON6/attention-releases"><b>attention-releases</b></a> · <sub>2026-12-25</sub><br/><i>Attention desktop release binaries and auto-update feed (no source code)</i></li>
+  <li><a href="https://github.com/AuroraKON6/attention-releases"><b>attention-releases</b></a> · <sub>2026-12-28</sub><br/><i>Attention desktop release binaries and auto-update feed (no source code)</i></li>
+  <li><a href="https://github.com/AuroraKON6/deskflow-rust"><b>deskflow-rust</b></a> <code>Rust</code> · <sub>2026-12-28</sub><br/><i>序 · Rust 重写版 — 纯 Rust + Direct2D / DirectComposition 原生 Windows 纸感桌面效率工具（单文件 255 KB，零 WebView2）</i></li>
+  <li><a href="https://github.com/AuroraKON6/deskflow"><b>deskflow</b></a> <code>HTML</code> · <sub>2026-12-28</sub><br/><i>序 · 桌面效率工具 — 三个住在你桌面上的小卡片:今日待办钉住拖延,倒计时盯着 Deadline,文件收纳把杂物码得整整齐齐。</i></li>
   <li><a href="https://github.com/AuroraKON6/hotboard-aggregator"><b>hotboard-aggregator</b></a> <code>Python</code> · <sub>2026-12-08</sub><br/><i>全网实时热点榜：多平台热榜聚合 + 事件脉络检索，交付为腾讯云 ADP 工作流、SCF 上传包与 Widget</i></li>
   <li><a href="https://github.com/AuroraKON6/adp-skills"><b>adp-skills</b></a> <code>Python</code> · <sub>2026-12-08</sub><br/><i>腾讯云 ADP 技能包：AI 海报生成 / 图生视频 / 图片风格转绘 / 视觉协同（SKILL.md + references + 脚本）</i></li>
-  <li><a href="https://github.com/AuroraKON6/adp-release-notes"><b>adp-release-notes</b></a> · <sub>2026-12-08</sub><br/><i>腾讯云 ADP 四个 AIGC 应用的改造与发布说明 + 文本辅助工具产品形态设计</i></li>
-  <li><a href="https://github.com/AuroraKON6/adp-custom-tools"><b>adp-custom-tools</b></a> <code>Python</code> · <sub>2026-12-08</sub><br/><i>ADP 代码内置工具与配置文案：图生视频工具实现（纯标准库 TC3 签名）、Skill 上传包打包脚本</i></li>
 </ul>
 
 <h3>Hello from <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> Guangzhou! 广州此刻</h3>
-<p>Currently, the weather is: <b>10.0°C</b> (feels like <b>7.9°C</b>), <i>晴朗夜晚 / Clear night</i> 🌙<br/>
-Humidity 湿度: <b>66%</b> · Wind 风速: <b>4.9 km/h</b><br/>
-Today, the sun rises at <b>07:06</b> and sets at <b>17:49</b> (CST / UTC+8).</p>
+<p>Currently, the weather is: <b>12.8°C</b> (feels like <b>10.9°C</b>), <i>大部晴朗 / Mainly clear</i> 🌤️<br/>
+Humidity 湿度: <b>59%</b> · Wind 风速: <b>4.3 km/h</b><br/>
+Today, the sun rises at <b>07:06</b> and sets at <b>17:50</b> (CST / UTC+8).</p>
 
 <h3>Where to find me · 联系我</h3>
 <p>
@@ -118,9 +118,9 @@ Today, the sun rises at <b>07:06</b> and sets at <b>17:49</b> (CST / UTC+8).</p>
 
 ---
 
-<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>!<br/>本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新 · Last refresh：<b>2026-12-28 23:06 CST</b></p>
+<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>!<br/>本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新 · Last refresh：<b>2026-12-29 09:22 CST</b></p>
 <p align="center">
   <img alt="README build" src="https://github.com/AuroraKON6/AuroraKON6/actions/workflows/update-readme.yml/badge.svg" />
   <img alt="Stars" src="https://img.shields.io/github/stars/AuroraKON6/AuroraKON6?style=flat-square&labelColor=343b41" />
-  <img alt="Public Repos" src="https://img.shields.io/badge/Public%20Repos-21-2ea44f?style=flat-square&labelColor=343b41" />
+  <img alt="Public Repos" src="https://img.shields.io/badge/Public%20Repos-22-2ea44f?style=flat-square&labelColor=343b41" />
 </p>

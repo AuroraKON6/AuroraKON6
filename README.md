@@ -98,16 +98,16 @@ Exploring practical LLM Agents, multimodal creation, and full-stack apps. 专注
 
 <h3>Recent public updates · 近期公开动态</h3>
 <ul>
+  <li><a href="https://github.com/AuroraKON6/attention"><b>attention</b></a> <code>Python</code> · <sub>2026-12-29</sub><br/><i>Attention — attention is all we need. Local-first deep-study workspace: 3-in-1 PDF/Web/Video reader, Obsidian-compati...</i></li>
   <li><a href="https://github.com/AuroraKON6/attention-releases"><b>attention-releases</b></a> · <sub>2026-12-29</sub><br/><i>Attention desktop release binaries and auto-update feed (no source code)</i></li>
   <li><a href="https://github.com/AuroraKON6/deskflow-rust"><b>deskflow-rust</b></a> <code>Rust</code> · <sub>2026-12-28</sub><br/><i>序 · Rust 重写版 — 纯 Rust + Direct2D / DirectComposition 原生 Windows 纸感桌面效率工具（单文件 255 KB，零 WebView2）</i></li>
   <li><a href="https://github.com/AuroraKON6/deskflow"><b>deskflow</b></a> <code>HTML</code> · <sub>2026-12-28</sub><br/><i>序 · 桌面效率工具 — 三个住在你桌面上的小卡片:今日待办钉住拖延,倒计时盯着 Deadline,文件收纳把杂物码得整整齐齐。</i></li>
   <li><a href="https://github.com/AuroraKON6/hotboard-aggregator"><b>hotboard-aggregator</b></a> <code>Python</code> · <sub>2026-12-08</sub><br/><i>全网实时热点榜：多平台热榜聚合 + 事件脉络检索，交付为腾讯云 ADP 工作流、SCF 上传包与 Widget</i></li>
-  <li><a href="https://github.com/AuroraKON6/adp-skills"><b>adp-skills</b></a> <code>Python</code> · <sub>2026-12-08</sub><br/><i>腾讯云 ADP 技能包：AI 海报生成 / 图生视频 / 图片风格转绘 / 视觉协同（SKILL.md + references + 脚本）</i></li>
 </ul>
 
 <h3>Hello from <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> Guangzhou! 广州此刻</h3>
-<p>Currently, the weather is: <b>13.6°C</b> (feels like <b>13.3°C</b>), <i>阴 / Overcast</i> ☁️<br/>
-Humidity 湿度: <b>81%</b> · Wind 风速: <b>2.3 km/h</b><br/>
+<p>Currently, the weather is: <b>16.1°C</b> (feels like <b>15.9°C</b>), <i>阴 / Overcast</i> ☁️<br/>
+Humidity 湿度: <b>76%</b> · Wind 风速: <b>4.7 km/h</b><br/>
 Today, the sun rises at <b>07:07</b> and sets at <b>17:51</b> (CST / UTC+8).</p>
 
 <h3>Where to find me · 联系我</h3>
@@ -118,9 +118,9 @@ Today, the sun rises at <b>07:07</b> and sets at <b>17:51</b> (CST / UTC+8).</p>
 
 ---
 
-<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>!<br/>本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新 · Last refresh：<b>2026-12-30 03:23 CST</b></p>
+<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>!<br/>本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新 · Last refresh：<b>2026-12-30 09:43 CST</b></p>
 <p align="center">
   <img alt="README build" src="https://github.com/AuroraKON6/AuroraKON6/actions/workflows/update-readme.yml/badge.svg" />
   <img alt="Stars" src="https://img.shields.io/github/stars/AuroraKON6/AuroraKON6?style=flat-square&labelColor=343b41" />
-  <img alt="Public Repos" src="https://img.shields.io/badge/Public%20Repos-22-2ea44f?style=flat-square&labelColor=343b41" />
+  <img alt="Public Repos" src="https://img.shields.io/badge/Public%20Repos-23-2ea44f?style=flat-square&labelColor=343b41" />
 </p>

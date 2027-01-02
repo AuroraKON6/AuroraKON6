@@ -106,8 +106,8 @@ Exploring practical LLM Agents, multimodal creation, and full-stack apps. 专注
 </ul>
 
 <h3>Hello from <img src="https://cdn-icons-png.flaticon.com/512/197/197375.png" width="14" alt="CN" /> Guangzhou! 广州此刻</h3>
-<p>Currently, the weather is: <b>11.8°C</b> (feels like <b>8.2°C</b>), <i>阴 / Overcast</i> ☁️<br/>
-Humidity 湿度: <b>51%</b> · Wind 风速: <b>12.8 km/h</b><br/>
+<p>Currently, the weather is: <b>12.8°C</b> (feels like <b>10.3°C</b>), <i>阴 / Overcast</i> ☁️<br/>
+Humidity 湿度: <b>56%</b> · Wind 风速: <b>8.2 km/h</b><br/>
 Today, the sun rises at <b>07:08</b> and sets at <b>17:52</b> (CST / UTC+8).</p>
 
 <h3>Where to find me · 联系我</h3>
@@ -118,7 +118,7 @@ Today, the sun rises at <b>07:08</b> and sets at <b>17:52</b> (CST / UTC+8).</p>
 
 ---
 
-<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>!<br/>本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新 · Last refresh：<b>2027-01-02 09:45 CST</b></p>
+<p align="center">This <i>README</i> file is generated automatically <b>every 3 hours</b>!<br/>本主页每 <b>3 小时</b>由 GitHub Actions 自动刷新 · Last refresh：<b>2027-01-02 17:46 CST</b></p>
 <p align="center">
   <img alt="README build" src="https://github.com/AuroraKON6/AuroraKON6/actions/workflows/update-readme.yml/badge.svg" />
   <img alt="Stars" src="https://img.shields.io/github/stars/AuroraKON6/AuroraKON6?style=flat-square&labelColor=343b41" />
